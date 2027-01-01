@@ -1,10 +1,6 @@
-<p align="center">
-  <img src="assets/logo.svg" width="120" alt="Evernity Studio">
-</p>
+<h1><img src="assets/logo.svg" width="54" align="absmiddle" alt="Evernity Studio"> Evernity Studio</h1>
 
-<h1 align="center">Evernity Studio</h1>
-
-<p align="center">
+<p>
   <strong>创造无限可能 ✨</strong><br>
   <sub>独立开发工作室 · 专注把想法做成稳定运行的小工具与服务</sub>
 </p>
