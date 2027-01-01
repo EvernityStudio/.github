@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="860" viewBox="95 85 860 860">
+  <title>Evernity</title>
+  <rect x="95" y="85" width="860" height="860" rx="150" fill="#FFFFFF"/>
+  <g transform="translate(512 512) rotate(-17) skewX(-14) skewY(3) scale(1.02 0.93) translate(-512 -512) translate(26 30)">
+    <g fill="none" stroke="#533A4C" stroke-width="76" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10">
+      <path d="M368 368 H160 V656 H368 L656 368 H864 V656 H656 Z"/>
+      <path d="M160 512 H328"/>
+      <path d="M864 512 H696"/>
+    </g>
+    <path d="M512 430 Q512 512 594 512 Q512 512 512 594 Q512 512 430 512 Q512 512 512 430 Z" fill="#533A4C"/>
+  </g>
+  <g transform="translate(512 512) rotate(-17) skewX(-14) skewY(3) scale(1.02 0.93) translate(-512 -512)">
+    <g fill="none" stroke="#000000" stroke-width="76" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10">
+      <path d="M368 368 H160 V656 H368 L656 368 H864 V656 H656 Z"/>
+      <path d="M160 512 H328"/>
+      <path d="M864 512 H696"/>
+    </g>
+    <path d="M512 430 Q512 512 594 512 Q512 512 512 594 Q512 512 430 512 Q512 512 512 430 Z" fill="#F2A0BC"/>
+  </g>
+  <path d="M836 164 Q836 190 862 190 Q836 190 836 216 Q836 190 810 190 Q836 190 836 164 Z" fill="#F2A0BC"/>
+  <path d="M160 836 Q160 851 175 851 Q160 851 160 866 Q160 851 145 851 Q160 851 160 836 Z" fill="#F2A0BC"/>
+  <path d="M232 241 Q232 250 241 250 Q232 250 232 259 Q232 250 223 250 Q232 250 232 241 Z" fill="#000000"/>
+  <path d="M858 759 Q858 768 867 768 Q858 768 858 777 Q858 768 849 768 Q858 768 858 759 Z" fill="#000000"/>
+</svg>
