@@ -1,0 +1,2 @@
+# .github
+EvernityStudio organization profile
